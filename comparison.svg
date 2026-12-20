@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 318" font-family="sans-serif">
+<rect width="100%" height="100%" rx="12" fill="#102437"/>
+<text x="24" y="36" fill="white" font-size="21">Fraction of queries with a top-five match</text>
+<text x="24" y="76" fill="white">word</text>
+<rect x="220" y="60" width="480" height="20" rx="4" fill="#294258"/>
+<rect x="220" y="60" width="316.8" height="20" rx="4" fill="#64e2c8"/>
+<text x="720" y="76" fill="white">0.660</text>
+<text x="24" y="114" fill="white">char</text>
+<rect x="220" y="98" width="480" height="20" rx="4" fill="#294258"/>
+<rect x="220" y="98" width="367.68" height="20" rx="4" fill="#92bcff"/>
+<text x="720" y="114" fill="white">0.766</text>
+<text x="24" y="152" fill="white">blend</text>
+<rect x="220" y="136" width="480" height="20" rx="4" fill="#294258"/>
+<rect x="220" y="136" width="336.96" height="20" rx="4" fill="#64e2c8"/>
+<text x="720" y="152" fill="white">0.702</text>
+<text x="24" y="190" fill="white">hi_direct</text>
+<rect x="220" y="174" width="480" height="20" rx="4" fill="#294258"/>
+<rect x="220" y="174" width="10.08" height="20" rx="4" fill="#92bcff"/>
+<text x="720" y="190" fill="white">0.021</text>
+<text x="24" y="228" fill="white">hi_nearest</text>
+<rect x="220" y="212" width="480" height="20" rx="4" fill="#294258"/>
+<rect x="220" y="212" width="193.92000000000002" height="20" rx="4" fill="#64e2c8"/>
+<text x="720" y="228" fill="white">0.404</text>
+<text x="24" y="266" fill="white">hi_ridge</text>
+<rect x="220" y="250" width="480" height="20" rx="4" fill="#294258"/>
+<rect x="220" y="250" width="245.28" height="20" rx="4" fill="#92bcff"/>
+<text x="720" y="266" fill="white">0.511</text>
+</svg>

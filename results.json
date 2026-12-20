@@ -1,0 +1,1464 @@
+{
+  "validation": {
+    "0.001": 0.3550247662402598,
+    "0.01": 0.35574095557116897,
+    "0.1": 0.3304911645911416,
+    "1.0": 0.2239902443192758,
+    "10.0": 0.07383601219568142
+  },
+  "penalty": 0.01,
+  "test": {
+    "word": {
+      "mrr": 0.5297029046630934,
+      "hit1": 0.44680851063829785,
+      "hit5": 0.6595744680851063,
+      "cases": [
+        {
+          "target": "Article 3",
+          "rank": 1.0,
+          "first": "Article 3"
+        },
+        {
+          "target": "Article 12",
+          "rank": 120.0,
+          "first": "Article 296"
+        },
+        {
+          "target": "Article 13",
+          "rank": 1.0,
+          "first": "Article 13"
+        },
+        {
+          "target": "Article 15",
+          "rank": 2.0,
+          "first": "Article 23"
+        },
+        {
+          "target": "Article 16",
+          "rank": 1.0,
+          "first": "Article 16"
+        },
+        {
+          "target": "Article 38",
+          "rank": 19.0,
+          "first": "Article 339"
+        },
+        {
+          "target": "Article 40",
+          "rank": 6.0,
+          "first": "Article 243I"
+        },
+        {
+          "target": "Article 44",
+          "rank": 1.0,
+          "first": "Article 44"
+        },
+        {
+          "target": "Article 48A",
+          "rank": 1.0,
+          "first": "Article 48A"
+        },
+        {
+          "target": "Article 61",
+          "rank": 205.0,
+          "first": "Article 56"
+        },
+        {
+          "target": "Article 69",
+          "rank": 9.0,
+          "first": "Article 71"
+        },
+        {
+          "target": "Article 71",
+          "rank": 1.0,
+          "first": "Article 71"
+        },
+        {
+          "target": "Article 91",
+          "rank": 2.0,
+          "first": "Article 184"
+        },
+        {
+          "target": "Article 100",
+          "rank": 1.0,
+          "first": "Article 100"
+        },
+        {
+          "target": "Article 101",
+          "rank": 79.0,
+          "first": "Article 332"
+        },
+        {
+          "target": "Article 102",
+          "rank": 273.0,
+          "first": "Article 169"
+        },
+        {
+          "target": "Article 104",
+          "rank": 1.0,
+          "first": "Article 104"
+        },
+        {
+          "target": "Article 109",
+          "rank": 13.0,
+          "first": "Article 199"
+        },
+        {
+          "target": "Article 115",
+          "rank": 3.0,
+          "first": "Article 337"
+        },
+        {
+          "target": "Article 130",
+          "rank": 101.0,
+          "first": "Article 374"
+        },
+        {
+          "target": "Article 132",
+          "rank": 25.0,
+          "first": "Article 374"
+        },
+        {
+          "target": "Article 162",
+          "rank": 1.0,
+          "first": "Article 162"
+        },
+        {
+          "target": "Article 202",
+          "rank": 5.0,
+          "first": "Article 205"
+        },
+        {
+          "target": "Article 204",
+          "rank": 1.0,
+          "first": "Article 204"
+        },
+        {
+          "target": "Article 217",
+          "rank": 3.0,
+          "first": "Article 376"
+        },
+        {
+          "target": "Article 241",
+          "rank": 5.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243T",
+          "rank": 1.0,
+          "first": "Article 243T"
+        },
+        {
+          "target": "Article 243ZB",
+          "rank": 4.5,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243ZP",
+          "rank": 18.0,
+          "first": "Article 296"
+        },
+        {
+          "target": "Article 243ZQ",
+          "rank": 2.0,
+          "first": "Article 35"
+        },
+        {
+          "target": "Article 245",
+          "rank": 5.0,
+          "first": "Article 252"
+        },
+        {
+          "target": "Article 263",
+          "rank": 86.0,
+          "first": "Article 213"
+        },
+        {
+          "target": "Article 268",
+          "rank": 4.0,
+          "first": "Article 268A"
+        },
+        {
+          "target": "Article 282",
+          "rank": 84.0,
+          "first": "Article 202"
+        },
+        {
+          "target": "Article 293",
+          "rank": 33.0,
+          "first": "Article 334"
+        },
+        {
+          "target": "Article 295",
+          "rank": 1.0,
+          "first": "Article 295"
+        },
+        {
+          "target": "Article 301",
+          "rank": 1.0,
+          "first": "Article 301"
+        },
+        {
+          "target": "Article 312A",
+          "rank": 1.0,
+          "first": "Article 312A"
+        },
+        {
+          "target": "Article 315",
+          "rank": 1.0,
+          "first": "Article 315"
+        },
+        {
+          "target": "Article 323B",
+          "rank": 1.0,
+          "first": "Article 323B"
+        },
+        {
+          "target": "Article 325",
+          "rank": 1.0,
+          "first": "Article 325"
+        },
+        {
+          "target": "Article 346",
+          "rank": 1.0,
+          "first": "Article 346"
+        },
+        {
+          "target": "Article 348",
+          "rank": 1.0,
+          "first": "Article 348"
+        },
+        {
+          "target": "Article 361A",
+          "rank": 1.0,
+          "first": "Article 361A"
+        },
+        {
+          "target": "Article 371H",
+          "rank": 1.0,
+          "first": "Article 371H"
+        },
+        {
+          "target": "Article 372A",
+          "rank": 184.0,
+          "first": "Article 162"
+        },
+        {
+          "target": "Article 393",
+          "rank": 18.0,
+          "first": "Article 18"
+        }
+      ]
+    },
+    "char": {
+      "mrr": 0.5080129903548831,
+      "hit1": 0.3404255319148936,
+      "hit5": 0.7659574468085106,
+      "cases": [
+        {
+          "target": "Article 3",
+          "rank": 1.0,
+          "first": "Article 3"
+        },
+        {
+          "target": "Article 12",
+          "rank": 214.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 13",
+          "rank": 1.0,
+          "first": "Article 13"
+        },
+        {
+          "target": "Article 15",
+          "rank": 2.0,
+          "first": "Article 23"
+        },
+        {
+          "target": "Article 16",
+          "rank": 2.0,
+          "first": "Article 24"
+        },
+        {
+          "target": "Article 38",
+          "rank": 2.0,
+          "first": "Article 339"
+        },
+        {
+          "target": "Article 40",
+          "rank": 3.0,
+          "first": "Article 243"
+        },
+        {
+          "target": "Article 44",
+          "rank": 1.0,
+          "first": "Article 44"
+        },
+        {
+          "target": "Article 48A",
+          "rank": 1.0,
+          "first": "Article 48A"
+        },
+        {
+          "target": "Article 61",
+          "rank": 98.0,
+          "first": "Article 56"
+        },
+        {
+          "target": "Article 69",
+          "rank": 4.0,
+          "first": "Article 63"
+        },
+        {
+          "target": "Article 71",
+          "rank": 1.0,
+          "first": "Article 71"
+        },
+        {
+          "target": "Article 91",
+          "rank": 2.0,
+          "first": "Article 184"
+        },
+        {
+          "target": "Article 100",
+          "rank": 1.0,
+          "first": "Article 100"
+        },
+        {
+          "target": "Article 101",
+          "rank": 22.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 102",
+          "rank": 4.0,
+          "first": "Article 243F"
+        },
+        {
+          "target": "Article 104",
+          "rank": 3.0,
+          "first": "Article 243V"
+        },
+        {
+          "target": "Article 109",
+          "rank": 48.0,
+          "first": "Article 110"
+        },
+        {
+          "target": "Article 115",
+          "rank": 2.0,
+          "first": "Article 337"
+        },
+        {
+          "target": "Article 130",
+          "rank": 66.0,
+          "first": "Article 218"
+        },
+        {
+          "target": "Article 132",
+          "rank": 5.0,
+          "first": "Article 374"
+        },
+        {
+          "target": "Article 162",
+          "rank": 1.0,
+          "first": "Article 162"
+        },
+        {
+          "target": "Article 202",
+          "rank": 11.0,
+          "first": "Article 115"
+        },
+        {
+          "target": "Article 204",
+          "rank": 5.0,
+          "first": "Article 368"
+        },
+        {
+          "target": "Article 217",
+          "rank": 2.0,
+          "first": "Article 376"
+        },
+        {
+          "target": "Article 241",
+          "rank": 2.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243T",
+          "rank": 1.0,
+          "first": "Article 243T"
+        },
+        {
+          "target": "Article 243ZB",
+          "rank": 3.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243ZP",
+          "rank": 188.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 243ZQ",
+          "rank": 15.0,
+          "first": "Article 20"
+        },
+        {
+          "target": "Article 245",
+          "rank": 5.0,
+          "first": "Article 251"
+        },
+        {
+          "target": "Article 263",
+          "rank": 63.0,
+          "first": "Article 169"
+        },
+        {
+          "target": "Article 268",
+          "rank": 3.0,
+          "first": "Article 268A"
+        },
+        {
+          "target": "Article 282",
+          "rank": 126.0,
+          "first": "Article 112"
+        },
+        {
+          "target": "Article 293",
+          "rank": 13.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 295",
+          "rank": 1.0,
+          "first": "Article 295"
+        },
+        {
+          "target": "Article 301",
+          "rank": 2.0,
+          "first": "Article 302"
+        },
+        {
+          "target": "Article 312A",
+          "rank": 1.0,
+          "first": "Article 312A"
+        },
+        {
+          "target": "Article 315",
+          "rank": 1.0,
+          "first": "Article 315"
+        },
+        {
+          "target": "Article 323B",
+          "rank": 1.0,
+          "first": "Article 323B"
+        },
+        {
+          "target": "Article 325",
+          "rank": 1.0,
+          "first": "Article 325"
+        },
+        {
+          "target": "Article 346",
+          "rank": 1.0,
+          "first": "Article 346"
+        },
+        {
+          "target": "Article 348",
+          "rank": 2.0,
+          "first": "Article 345"
+        },
+        {
+          "target": "Article 361A",
+          "rank": 4.0,
+          "first": "Article 194"
+        },
+        {
+          "target": "Article 371H",
+          "rank": 1.0,
+          "first": "Article 371H"
+        },
+        {
+          "target": "Article 372A",
+          "rank": 3.0,
+          "first": "Article 392"
+        },
+        {
+          "target": "Article 393",
+          "rank": 1.0,
+          "first": "Article 393"
+        }
+      ]
+    },
+    "blend": {
+      "mrr": 0.53300100005288,
+      "hit1": 0.40425531914893614,
+      "hit5": 0.7021276595744681,
+      "cases": [
+        {
+          "target": "Article 3",
+          "rank": 1.0,
+          "first": "Article 3"
+        },
+        {
+          "target": "Article 12",
+          "rank": 154.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 13",
+          "rank": 1.0,
+          "first": "Article 13"
+        },
+        {
+          "target": "Article 15",
+          "rank": 2.0,
+          "first": "Article 23"
+        },
+        {
+          "target": "Article 16",
+          "rank": 1.0,
+          "first": "Article 16"
+        },
+        {
+          "target": "Article 38",
+          "rank": 6.0,
+          "first": "Article 339"
+        },
+        {
+          "target": "Article 40",
+          "rank": 5.0,
+          "first": "Article 243"
+        },
+        {
+          "target": "Article 44",
+          "rank": 1.0,
+          "first": "Article 44"
+        },
+        {
+          "target": "Article 48A",
+          "rank": 1.0,
+          "first": "Article 48A"
+        },
+        {
+          "target": "Article 61",
+          "rank": 144.0,
+          "first": "Article 56"
+        },
+        {
+          "target": "Article 69",
+          "rank": 5.0,
+          "first": "Article 63"
+        },
+        {
+          "target": "Article 71",
+          "rank": 1.0,
+          "first": "Article 71"
+        },
+        {
+          "target": "Article 91",
+          "rank": 2.0,
+          "first": "Article 184"
+        },
+        {
+          "target": "Article 100",
+          "rank": 1.0,
+          "first": "Article 100"
+        },
+        {
+          "target": "Article 101",
+          "rank": 37.0,
+          "first": "Article 332"
+        },
+        {
+          "target": "Article 102",
+          "rank": 16.0,
+          "first": "Article 243F"
+        },
+        {
+          "target": "Article 104",
+          "rank": 1.0,
+          "first": "Article 104"
+        },
+        {
+          "target": "Article 109",
+          "rank": 21.0,
+          "first": "Article 110"
+        },
+        {
+          "target": "Article 115",
+          "rank": 3.0,
+          "first": "Article 337"
+        },
+        {
+          "target": "Article 130",
+          "rank": 75.0,
+          "first": "Article 374"
+        },
+        {
+          "target": "Article 132",
+          "rank": 13.0,
+          "first": "Article 374"
+        },
+        {
+          "target": "Article 162",
+          "rank": 1.0,
+          "first": "Article 162"
+        },
+        {
+          "target": "Article 202",
+          "rank": 7.0,
+          "first": "Article 205"
+        },
+        {
+          "target": "Article 204",
+          "rank": 2.0,
+          "first": "Article 114"
+        },
+        {
+          "target": "Article 217",
+          "rank": 2.0,
+          "first": "Article 376"
+        },
+        {
+          "target": "Article 241",
+          "rank": 2.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243T",
+          "rank": 1.0,
+          "first": "Article 243T"
+        },
+        {
+          "target": "Article 243ZB",
+          "rank": 4.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243ZP",
+          "rank": 63.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 243ZQ",
+          "rank": 2.0,
+          "first": "Article 35"
+        },
+        {
+          "target": "Article 245",
+          "rank": 5.0,
+          "first": "Article 251"
+        },
+        {
+          "target": "Article 263",
+          "rank": 73.0,
+          "first": "Article 169"
+        },
+        {
+          "target": "Article 268",
+          "rank": 3.0,
+          "first": "Article 268A"
+        },
+        {
+          "target": "Article 282",
+          "rank": 100.0,
+          "first": "Article 202"
+        },
+        {
+          "target": "Article 293",
+          "rank": 18.0,
+          "first": "Article 300"
+        },
+        {
+          "target": "Article 295",
+          "rank": 1.0,
+          "first": "Article 295"
+        },
+        {
+          "target": "Article 301",
+          "rank": 2.0,
+          "first": "Article 302"
+        },
+        {
+          "target": "Article 312A",
+          "rank": 1.0,
+          "first": "Article 312A"
+        },
+        {
+          "target": "Article 315",
+          "rank": 1.0,
+          "first": "Article 315"
+        },
+        {
+          "target": "Article 323B",
+          "rank": 1.0,
+          "first": "Article 323B"
+        },
+        {
+          "target": "Article 325",
+          "rank": 1.0,
+          "first": "Article 325"
+        },
+        {
+          "target": "Article 346",
+          "rank": 1.0,
+          "first": "Article 346"
+        },
+        {
+          "target": "Article 348",
+          "rank": 1.0,
+          "first": "Article 348"
+        },
+        {
+          "target": "Article 361A",
+          "rank": 3.0,
+          "first": "Article 194"
+        },
+        {
+          "target": "Article 371H",
+          "rank": 1.0,
+          "first": "Article 371H"
+        },
+        {
+          "target": "Article 372A",
+          "rank": 18.0,
+          "first": "Article 162"
+        },
+        {
+          "target": "Article 393",
+          "rank": 1.0,
+          "first": "Article 393"
+        }
+      ]
+    },
+    "hi_direct": {
+      "mrr": 0.025477125376677942,
+      "hit1": 0.02127659574468085,
+      "hit5": 0.02127659574468085,
+      "cases": [
+        {
+          "target": "Article 3",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 12",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 13",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 15",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 16",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 38",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 40",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 44",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 48A",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 61",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 69",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 71",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 91",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 100",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 101",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 102",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 104",
+          "rank": 1.0,
+          "first": "Article 104"
+        },
+        {
+          "target": "Article 109",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 115",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 130",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 132",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 162",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 202",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 204",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 217",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 241",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 243T",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 243ZB",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 243ZP",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 243ZQ",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 245",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 263",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 268",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 282",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 293",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 295",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 301",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 312A",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 315",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 323B",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 325",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 346",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 348",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 361A",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 371H",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 372A",
+          "rank": 233.0,
+          "first": "Preamble"
+        },
+        {
+          "target": "Article 393",
+          "rank": 233.0,
+          "first": "Preamble"
+        }
+      ]
+    },
+    "hi_nearest": {
+      "mrr": 0.2666892844551738,
+      "hit1": 0.14893617021276595,
+      "hit5": 0.40425531914893614,
+      "cases": [
+        {
+          "target": "Article 3",
+          "rank": 122.0,
+          "first": "Article 368"
+        },
+        {
+          "target": "Article 12",
+          "rank": 154.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 13",
+          "rank": 53.0,
+          "first": "Article 37"
+        },
+        {
+          "target": "Article 15",
+          "rank": 39.0,
+          "first": "Article 23"
+        },
+        {
+          "target": "Article 16",
+          "rank": 69.0,
+          "first": "Article 14"
+        },
+        {
+          "target": "Article 38",
+          "rank": 268.0,
+          "first": "Article 51"
+        },
+        {
+          "target": "Article 40",
+          "rank": 116.0,
+          "first": "Article 243I"
+        },
+        {
+          "target": "Article 44",
+          "rank": 208.0,
+          "first": "Article 11"
+        },
+        {
+          "target": "Article 48A",
+          "rank": 3.0,
+          "first": "Article 21"
+        },
+        {
+          "target": "Article 61",
+          "rank": 174.0,
+          "first": "Article 71"
+        },
+        {
+          "target": "Article 69",
+          "rank": 5.0,
+          "first": "Article 99"
+        },
+        {
+          "target": "Article 71",
+          "rank": 1.0,
+          "first": "Article 71"
+        },
+        {
+          "target": "Article 91",
+          "rank": 14.0,
+          "first": "Article 95"
+        },
+        {
+          "target": "Article 100",
+          "rank": 1.0,
+          "first": "Article 100"
+        },
+        {
+          "target": "Article 101",
+          "rank": 37.0,
+          "first": "Article 332"
+        },
+        {
+          "target": "Article 102",
+          "rank": 16.0,
+          "first": "Article 243F"
+        },
+        {
+          "target": "Article 104",
+          "rank": 2.0,
+          "first": "Article 193"
+        },
+        {
+          "target": "Article 109",
+          "rank": 21.0,
+          "first": "Article 110"
+        },
+        {
+          "target": "Article 115",
+          "rank": 3.0,
+          "first": "Article 337"
+        },
+        {
+          "target": "Article 130",
+          "rank": 420.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 132",
+          "rank": 13.0,
+          "first": "Article 374"
+        },
+        {
+          "target": "Article 162",
+          "rank": 1.0,
+          "first": "Article 162"
+        },
+        {
+          "target": "Article 202",
+          "rank": 7.0,
+          "first": "Article 205"
+        },
+        {
+          "target": "Article 204",
+          "rank": 2.0,
+          "first": "Article 114"
+        },
+        {
+          "target": "Article 217",
+          "rank": 14.0,
+          "first": "Article 156"
+        },
+        {
+          "target": "Article 241",
+          "rank": 26.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243T",
+          "rank": 1.0,
+          "first": "Article 243T"
+        },
+        {
+          "target": "Article 243ZB",
+          "rank": 4.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243ZP",
+          "rank": 365.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 243ZQ",
+          "rank": 58.0,
+          "first": "Article 35"
+        },
+        {
+          "target": "Article 245",
+          "rank": 2.0,
+          "first": "Article 13"
+        },
+        {
+          "target": "Article 263",
+          "rank": 198.0,
+          "first": "Article 244A"
+        },
+        {
+          "target": "Article 268",
+          "rank": 4.0,
+          "first": "Article 268A"
+        },
+        {
+          "target": "Article 282",
+          "rank": 79.0,
+          "first": "Article 315"
+        },
+        {
+          "target": "Article 293",
+          "rank": 1.0,
+          "first": "Article 293"
+        },
+        {
+          "target": "Article 295",
+          "rank": 1.0,
+          "first": "Article 295"
+        },
+        {
+          "target": "Article 301",
+          "rank": 2.0,
+          "first": "Article 302"
+        },
+        {
+          "target": "Article 312A",
+          "rank": 11.0,
+          "first": "Article 318"
+        },
+        {
+          "target": "Article 315",
+          "rank": 8.0,
+          "first": "Article 264"
+        },
+        {
+          "target": "Article 323B",
+          "rank": 2.0,
+          "first": "Article 323A"
+        },
+        {
+          "target": "Article 325",
+          "rank": 364.0,
+          "first": "Article 193"
+        },
+        {
+          "target": "Article 346",
+          "rank": 1.0,
+          "first": "Article 346"
+        },
+        {
+          "target": "Article 348",
+          "rank": 83.0,
+          "first": "Article 129"
+        },
+        {
+          "target": "Article 361A",
+          "rank": 260.0,
+          "first": "Article 368"
+        },
+        {
+          "target": "Article 371H",
+          "rank": 2.0,
+          "first": "Article 371E"
+        },
+        {
+          "target": "Article 372A",
+          "rank": 121.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 393",
+          "rank": 4.0,
+          "first": "Article 392"
+        }
+      ]
+    },
+    "hi_ridge": {
+      "mrr": 0.32943733076702897,
+      "hit1": 0.19148936170212766,
+      "hit5": 0.5106382978723404,
+      "cases": [
+        {
+          "target": "Article 3",
+          "rank": 46.0,
+          "first": "Article 334"
+        },
+        {
+          "target": "Article 12",
+          "rank": 155.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 13",
+          "rank": 1.0,
+          "first": "Article 13"
+        },
+        {
+          "target": "Article 15",
+          "rank": 3.0,
+          "first": "Article 366"
+        },
+        {
+          "target": "Article 16",
+          "rank": 22.0,
+          "first": "Article 368"
+        },
+        {
+          "target": "Article 38",
+          "rank": 348.0,
+          "first": "Article 339"
+        },
+        {
+          "target": "Article 40",
+          "rank": 32.0,
+          "first": "Article 243I"
+        },
+        {
+          "target": "Article 44",
+          "rank": 88.0,
+          "first": "Article 11"
+        },
+        {
+          "target": "Article 48A",
+          "rank": 136.0,
+          "first": "Article 334"
+        },
+        {
+          "target": "Article 61",
+          "rank": 193.0,
+          "first": "Article 368"
+        },
+        {
+          "target": "Article 69",
+          "rank": 5.0,
+          "first": "Article 66"
+        },
+        {
+          "target": "Article 71",
+          "rank": 1.0,
+          "first": "Article 71"
+        },
+        {
+          "target": "Article 91",
+          "rank": 4.0,
+          "first": "Article 95"
+        },
+        {
+          "target": "Article 100",
+          "rank": 1.0,
+          "first": "Article 100"
+        },
+        {
+          "target": "Article 101",
+          "rank": 40.0,
+          "first": "Article 332"
+        },
+        {
+          "target": "Article 102",
+          "rank": 16.0,
+          "first": "Article 243F"
+        },
+        {
+          "target": "Article 104",
+          "rank": 2.0,
+          "first": "Article 193"
+        },
+        {
+          "target": "Article 109",
+          "rank": 25.0,
+          "first": "Article 110"
+        },
+        {
+          "target": "Article 115",
+          "rank": 3.0,
+          "first": "Article 337"
+        },
+        {
+          "target": "Article 130",
+          "rank": 398.0,
+          "first": "Article 334"
+        },
+        {
+          "target": "Article 132",
+          "rank": 9.0,
+          "first": "Article 374"
+        },
+        {
+          "target": "Article 162",
+          "rank": 1.0,
+          "first": "Article 162"
+        },
+        {
+          "target": "Article 202",
+          "rank": 7.0,
+          "first": "Article 205"
+        },
+        {
+          "target": "Article 204",
+          "rank": 2.0,
+          "first": "Article 114"
+        },
+        {
+          "target": "Article 217",
+          "rank": 2.0,
+          "first": "Article 376"
+        },
+        {
+          "target": "Article 241",
+          "rank": 2.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243T",
+          "rank": 1.0,
+          "first": "Article 243T"
+        },
+        {
+          "target": "Article 243ZB",
+          "rank": 4.0,
+          "first": "Article 1"
+        },
+        {
+          "target": "Article 243ZP",
+          "rank": 332.0,
+          "first": "Article 393"
+        },
+        {
+          "target": "Article 243ZQ",
+          "rank": 271.0,
+          "first": "Article 368"
+        },
+        {
+          "target": "Article 245",
+          "rank": 3.0,
+          "first": "Article 368"
+        },
+        {
+          "target": "Article 263",
+          "rank": 119.0,
+          "first": "Article 366"
+        },
+        {
+          "target": "Article 268",
+          "rank": 4.0,
+          "first": "Article 268A"
+        },
+        {
+          "target": "Article 282",
+          "rank": 131.0,
+          "first": "Article 27"
+        },
+        {
+          "target": "Article 293",
+          "rank": 12.0,
+          "first": "Article 334"
+        },
+        {
+          "target": "Article 295",
+          "rank": 1.0,
+          "first": "Article 295"
+        },
+        {
+          "target": "Article 301",
+          "rank": 2.0,
+          "first": "Article 302"
+        },
+        {
+          "target": "Article 312A",
+          "rank": 3.0,
+          "first": "Article 312"
+        },
+        {
+          "target": "Article 315",
+          "rank": 1.0,
+          "first": "Article 315"
+        },
+        {
+          "target": "Article 323B",
+          "rank": 2.0,
+          "first": "Article 323A"
+        },
+        {
+          "target": "Article 325",
+          "rank": 279.0,
+          "first": "Article 366"
+        },
+        {
+          "target": "Article 346",
+          "rank": 2.0,
+          "first": "Article 344"
+        },
+        {
+          "target": "Article 348",
+          "rank": 1.0,
+          "first": "Article 348"
+        },
+        {
+          "target": "Article 361A",
+          "rank": 171.0,
+          "first": "Article 194"
+        },
+        {
+          "target": "Article 371H",
+          "rank": 18.0,
+          "first": "Article 15"
+        },
+        {
+          "target": "Article 372A",
+          "rank": 74.0,
+          "first": "Article 162"
+        },
+        {
+          "target": "Article 393",
+          "rank": 1.0,
+          "first": "Article 393"
+        }
+      ]
+    }
+  }
+}
